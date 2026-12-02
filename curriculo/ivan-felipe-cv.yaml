@@ -1,0 +1,177 @@
+# Currículo otimizado para ATS e para a busca do LinkedIn.
+# Fontes: dados do LinkedIn (07, 08 e 09-*.md) e currículo anterior do Ivan.
+# Mapa de palavras-chave: curriculo/palavras-chave.md
+# Para gerar: rendercv render curriculo/ivan-felipe-cv.yaml
+cv:
+  name: Ivan Felipe
+  headline: Head de Marketing & Growth | Performance Marketing | SEO e GEO | Marketing B2B
+  location: Santo André, SP
+  email: ivanlippe@gmail.com
+  phone: "+55 11 97622-2569"
+  social_networks:
+    - network: LinkedIn
+      username: oivanfelipe
+  sections:
+    Resumo profissional:
+      - >-
+        Profissional de Marketing & Growth com experiência em marketing B2B, SaaS e agência de
+        performance. Transformo operação de marketing em crescimento previsível. Hoje coordeno
+        um time multifuncional na V4 Company, integrando Marketing e Vendas com foco em
+        processo, gestão e dados.
+      - >-
+        Atuação em growth marketing, performance marketing, geração de demanda, mídia paga
+        (Google Ads e Meta Ads), SEO, GEO, CRM e automação de marketing, com gestão orientada
+        a KPIs (CAC, LTV, ROAS).
+
+    Competências-chave:
+      - label: Growth e Performance Marketing
+        details: Growth marketing, performance marketing, geração de demanda (demand generation), lead generation, funil de vendas, CRO, inbound, outbound
+      - label: Mídia paga
+        details: Google Ads (Search, Display, YouTube), Meta Ads (Facebook e Instagram), gestão de budget, otimização de ROAS e CPL
+      - label: SEO e GEO
+        details: SEO técnico, SEO on-page e off-page, link building, marketing de conteúdo, GEO (Generative Engine Optimization)
+      - label: CRM, automação e dados
+        details: CRM, automação de marketing, nutrição de leads, gestão de pipeline, Google Analytics 4, Google Search Console, SEMrush, Google Tag Manager
+      - label: Liderança e gestão
+        details: Gestão de equipes multifuncionais, planejamento estratégico, operações de marketing, OKRs, Scrum, coaching
+      - label: Conteúdo e copy
+        details: Copywriting, storytelling, gatilhos mentais, estratégia de conteúdo B2B e B2C
+
+    Experiência profissional:
+      - company: V4 Company – Carvalho & Co.
+        position: Coordenador de Planejamento, Estratégia e Gestão (PE&G)
+        start_date: 2026-01
+        end_date: present
+        highlights:
+          - Liderança de squad multifuncional de growth e performance, com gestão de metas, KPIs e OKRs.
+          - "Planejamento estratégico e diagnóstico de novos clientes: mercado, ICP, funil de marketing e vendas e projeção de mídia paga."
+          - Acompanhamento de métricas de sucesso do cliente (CAC, LTV, ROAS) e integração entre Marketing, Vendas e Produto.
+          - "Gestão de pessoas: onboarding, feedback estruturado, coaching técnico e auditoria de qualidade das entregas."
+
+      - company: ALFA ERP
+        position: Head de Marketing & Growth
+        start_date: 2025-08
+        end_date: 2026-01
+        highlights:
+          - "**Redução de 50% no CPL e aumento de 140% nas agendas mensais em 45 dias** (base: julho de 2025)."
+          - Estratégia de growth marketing para SaaS B2B, integrando inbound marketing, outbound, mídia paga e parcerias.
+          - Gestão de mídia paga (Google Ads e Meta Ads) para geração de leads qualificados e otimização de CAC.
+          - Implantação de CRM e automação de marketing para nutrição de leads e previsibilidade de pipeline.
+          - Account-Based Marketing (ABM) com prospecção ativa e mensagem personalizada por segmento.
+          - SEO técnico e marketing de conteúdo para geração de demanda recorrente.
+          - Gestão do time de marketing, relacionamento com C-level e alinhamento direto com Vendas.
+
+      - company: V4 Company – Ferraz Piai & Co.
+        position: Coordenador de Planejamento, Estratégia e Gestão (PE&G)
+        start_date: 2025-01
+        end_date: 2025-08
+        highlights:
+          - Gestão de carteira com **30 contas simultâneas**, liderando squad multifuncional e alinhando clientes e time comercial.
+          - Redesenho da rotina de reuniões e alinhamentos, com foco em clareza de escopo, expectativa e prioridade.
+          - Gestão de KPIs (ROAS, CAC, LTV), processos internos e auditoria de qualidade das entregas de marketing.
+
+    Experiências anteriores:
+      - name: Cap de Squad – V4 Company (Ferraz Piai & Co.)
+        summary: Coordenação de squads de tráfego pago e SEO.
+        start_date: 2024-07
+        end_date: 2025-01
+      - name: Account Manager – V4 Company (Ferraz Piai & Co.)
+        summary: Gestão de contas, retenção de carteira e upsell.
+        start_date: 2024-05
+        end_date: 2024-07
+      - name: Analista de SEO – V4 Company (Ferraz Piai & Co.)
+        summary: SEO on-page e off-page, pesquisa de palavras-chave e auditoria técnica.
+        start_date: 2024-01
+        end_date: 2024-05
+      - name: Analista de SEO – Agência Labpix
+        summary: SEO técnico, link building, monitoramento de rankings e relatórios de desempenho.
+        start_date: 2022-03
+        end_date: 2024-01
+      - name: Assistente Administrativo de Contratos – Fundação do ABC
+        summary: Gestão e controle de contratos administrativos.
+        start_date: 2017-03
+        end_date: 2023-05
+
+    Certificações Google:
+      - bullet: Google Analytics
+      - bullet: Google Ads – Pesquisa
+      - bullet: Google Ads – Display
+      - bullet: Google Ads – Criativos
+      - bullet: Google Ads – Métricas e mensuração
+      - bullet: Google Ads – IA
+
+    Outras certificações e cursos:
+      - bullet: Lean Six Sigma Yellow Belt
+      - bullet: Cientista do Marketing – V4 Company Academy
+      - bullet: Gestão de Projetos – V4 Company Academy
+      - bullet: Fundamentos de Liderança – G4 Skills
+      - bullet: Copywriting e Gatilhos Mentais – Staage
+
+    Formação acadêmica:
+      - institution: UNIP – Universidade Paulista
+        area: Bacharelado em Comunicação Social – Publicidade e Propaganda
+        start_date: 2014
+        end_date: 2017
+
+design:
+  theme: classic
+  page:
+    size: a4
+    top_margin: 0.5in
+    bottom_margin: 0.5in
+    left_margin: 0.6in
+    right_margin: 0.6in
+    show_footer: false
+    show_top_note: false
+  colors:
+    name: rgb(20, 45, 80)
+    headline: rgb(20, 45, 80)
+    connections: rgb(20, 45, 80)
+    section_titles: rgb(20, 45, 80)
+    links: rgb(20, 45, 80)
+  typography:
+    alignment: left
+  header:
+    connections:
+      show_icons: false
+      separator: "|"
+      space_between_connections: 0.3cm
+  section_titles:
+    space_above: 0.55cm
+    space_below: 0.25cm
+  sections:
+    space_between_regular_entries: 0.8em
+    show_time_spans_in: []
+  entries:
+    allow_page_break: false
+    highlights:
+      space_between_items: 0.12em
+  templates:
+    experience_entry:
+      main_column: |-
+        **POSITION**
+        *COMPANY*
+        SUMMARY
+        HIGHLIGHTS
+      date_and_location_column: DATE
+    normal_entry:
+      main_column: |-
+        **NAME**
+        SUMMARY
+      date_and_location_column: DATE
+    education_entry:
+      main_column: |-
+        **INSTITUTION**
+        AREA
+      degree_column: ""
+      date_and_location_column: DATE
+
+locale:
+  language: portuguese
+
+settings:
+  render_command:
+    output_folder: output
+    dont_generate_html: true
+    dont_generate_markdown: true
+  pdf_title: Ivan Felipe - Currículo
