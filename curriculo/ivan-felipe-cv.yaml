@@ -1,80 +1,110 @@
-# Currículo gerado a partir dos dados do LinkedIn coletados neste repositório
-# (07, 08 e 09-*.md). Itens entre colchetes [ ] ainda não estão nos dados:
-# preencha e rode `rendercv render curriculo/ivan-felipe-cv.yaml`.
+# Currículo gerado a partir dos dados do LinkedIn (07, 08 e 09-*.md) e do
+# currículo anterior enviado pelo Ivan (cargos, datas, formação, contato).
+# Para gerar: rendercv render curriculo/ivan-felipe-cv.yaml
 cv:
   name: Ivan Felipe
-  headline: Líder de Growth & Performance | SEO + GEO | Operação de marketing com crescimento previsível
-  location: "[Cidade, UF]"
+  headline: Growth & Performance | SEO + GEO | B2B | Liderança de squads
+  location: Santo André, SP
+  email: ivanlippe@gmail.com
+  phone: "+55 11 97622-2569"
   social_networks:
     - network: LinkedIn
       username: oivanfelipe
   sections:
     resumo:
       - >-
-        Transformo operação de marketing em crescimento previsível. Em uma operação B2B de
-        serviços, reduzi o **CPL em 50%** e aumentei em **140% as agendas mensais em 45 dias**.
-        Hoje coordeno squads na V4 Company (unidade Carvalho & Co.), com foco em processo,
+        Transformo operação de marketing em crescimento previsível. Como Head de Marketing &
+        Growth em um SaaS B2B, reduzi o **CPL em 50%** e aumentei em **140% as agendas mensais
+        em 45 dias**. Hoje coordeno squads multifuncionais na V4 Company, com foco em processo,
         time e números que todo mundo entende.
       - >-
         Trajetória que começou na execução técnica de SEO, passou pela gestão de contas e pela
-        liderança de squads com metas e KPIs, e hoje conecta Marketing, Comercial e Produto
-        para dar previsibilidade ao pipeline.
+        liderança de squads, e hoje integra Marketing, Comercial e Produto. Forte orientação a
+        métricas (CAC, LTV, ROI, ROAS) e previsibilidade de pipeline.
 
     experiência:
-      - company: V4 Company (unidade Carvalho & Co.)
-        position: Coordenador de PE&G (Planejamento, Estratégia e Gestão)
+      - company: V4 Company – Carvalho & Co.
+        position: Coordenador de Planejamento, Estratégia e Gestão (PE&G)
         start_date: 2026-01
         end_date: present
-        location: "[Cidade, UF]"
         highlights:
-          - Coordenação de squads de growth e performance com rotinas, metas e KPIs claros para o time.
-          - Integração entre Marketing, Comercial e Produto para dar previsibilidade ao pipeline dos clientes.
-          - Condução do diagnóstico e do planejamento de novos clientes (mercado, ICP, funil de marketing e vendas, projeção de mídia).
-          - Estruturação de processos comerciais na fase inicial dos projetos, organizando a base de vendas antes da implantação de CRM.
+          - Liderança de squad multifuncional com foco em performance, rotinas, metas e KPIs claros para o time.
+          - Diagnóstico e planejamento de novos clientes (mercado, ICP, funil de marketing e vendas, projeção de mídia).
+          - Análise de métricas de sucesso do cliente (ROAS, CAC, LTV) e integração entre Marketing, Comercial e Produto.
+          - Onboarding, feedbacks estruturados e coaching técnico do time; auditoria de qualidade das entregas.
 
-      - company: Empresa B2B de serviços de TI (confidencial)
-        position: "[Cargo]"
-        date: "[mês] 2025 – jan. 2026"
-        location: "[Cidade, UF]"
+      - company: ALFA ERP
+        position: Head de Marketing & Growth
+        start_date: 2025-08
+        end_date: 2026-01
         highlights:
-          - "Redução de **50% no CPL** e aumento de **140% nas agendas mensais** em 45 dias (base de comparação: julho de 2025)."
-          - Estruturação da operação de marketing B2B e otimização do funil de geração de demanda.
+          - "**CPL -50% e agendas mensais +140% em 45 dias** (base de comparação: julho de 2025)."
+          - Estratégia de Marketing e Growth para SaaS B2B, integrando inbound, outbound, mídia paga e parcerias.
+          - Gestão de Google Ads e Meta Ads para geração de leads qualificados e otimização de CAC.
+          - Estruturação de CRM e automação de marketing para nutrição de leads e previsibilidade de pipeline.
+          - ABM com prospecção ativa e mensagem por segmento; SEO técnico e conteúdo para demanda recorrente.
+          - Coordenação do time de marketing, alinhamento direto com Comercial e relacionamento com C-level.
 
-      - company: V4 Company
-        position: "[Cargo]"
-        date: "[início] – [fim]"
-        location: "[Cidade, UF]"
+      - company: V4 Company – Ferraz Piai & Co.
+        position: Coordenador de Planejamento, Estratégia e Gestão (PE&G)
+        start_date: 2025-01
+        end_date: 2025-08
         highlights:
-          - Coordenação de **30 contas simultâneas**, com gestão de clientes, time e alinhamento com o comercial.
-          - Liderança de squads com metas e KPIs; redesenho da rotina de alinhamentos para priorizar clareza de escopo, expectativa e prioridade.
+          - Coordenação de **30 contas simultâneas**, com liderança de squad multifuncional e alinhamento com cliente e comercial.
+          - Redesenho da rotina de alinhamentos do time, priorizando clareza de escopo, expectativa e prioridade.
+          - Gestão de KPIs (ROAS, CAC, LTV), processos internos e auditoria de qualidade das entregas.
 
-      - company: Labpix
-        position: "[Cargo]"
-        date: "[início] – [fim]"
-        location: "[Cidade, UF]"
+      - company: V4 Company – Ferraz Piai & Co.
+        position: Cap de Squad, Account Manager e Analista de SEO
+        start_date: 2024-01
+        end_date: 2025-01
         highlights:
-          - Execução técnica de SEO, auditorias técnicas, on-page, off-page e link building.
-          - Monitoramento e análise com Google Search Console e SEMrush.
+          - "Cap de Squad (jul/2024 – jan/2025): coordenação de squads de performance com foco em tráfego pago e SEO."
+          - "Account Manager (mai/2024 – jul/2024): relacionamento com clientes, retenção de carteira e upsell."
+          - "Analista de SEO (jan/2024 – mai/2024): SEO on-page e off-page, palavras-chave e auditoria técnica."
+
+      - company: Agência Labpix
+        position: Analista de SEO
+        start_date: 2022-03
+        end_date: 2024-01
+        highlights:
+          - Planejamento e execução de SEO para clientes de diferentes segmentos.
+          - Otimização técnica de sites, link building, monitoramento de rankings e relatórios mensais de desempenho.
+
+      - company: Fundação do ABC
+        position: Assistente Administrativo de Contratos
+        start_date: 2017-03
+        end_date: 2023-05
+        highlights:
+          - Gestão e controle de contratos administrativos e interface com fornecedores.
 
     formação:
-      - institution: "[Instituição]"
-        area: "[Curso]"
-        degree: "[Grau]"
-        date: "[ano de conclusão]"
+      - institution: UNIP – Universidade Paulista
+        area: Bacharelado em Comunicação Social – Publicidade e Propaganda
+        start_date: 2014
+        end_date: 2017
 
     competências:
       - label: Growth e performance
-        details: Growth marketing, mídia paga, geração de demanda, otimização de funil B2B
+        details: Tráfego pago, inbound, ABM, CRO, funis de vendas, geração e nutrição de leads
       - label: SEO e GEO
         details: SEO técnico, on-page e off-page, link building, GEO (Generative Engine Optimization)
-      - label: Operação de marketing
-        details: Processos, playbooks, rotinas, KPIs, integração Marketing, Comercial e Produto
-      - label: Liderança
-        details: Gestão de squads, desenvolvimento de time, gestão de contas
+      - label: Mídia paga
+        details: Google Ads (Search, Display, YouTube), Meta Ads, gestão de budget e otimização de ROAS
+      - label: Dados e CRM
+        details: CAC, LTV, ROI, ROAS, GA4, Search Console, SEMrush, automação de marketing, gestão de pipeline
+      - label: Gestão e liderança
+        details: Squads multifuncionais, planejamento estratégico, OKRs, Scrum, coaching de time, P&L de marketing
+      - label: Conteúdo e copy
+        details: Copywriting estratégico, storytelling, gatilhos mentais, estratégia de conteúdo B2B e B2C
       - label: Ferramentas
-        details: Google Analytics, Google Ads, Google Search Console, SEMrush
-      - label: Certificações
-        details: "Google (Analytics, Pesquisa, Display, Criativos, métricas do Google Ads e IA); Lean Six Sigma Yellow Belt"
+        details: WordPress, Rank Math, Tag Manager, Meta Business Suite, Notion, Google Workspace
+
+    Certificações e cursos:
+      - bullet: "Google: Analytics, Pesquisa, Display, Criativos, métricas do Google Ads e IA"
+      - bullet: "Lean Six Sigma Yellow Belt"
+      - bullet: "V4 Company Academy: Cientista do Marketing; Gestão de Projetos"
+      - bullet: "G4 Skills: Fundamentos de Liderança · Staage: Copywriting e Gatilhos Mentais"
 
 design:
   theme: classic
