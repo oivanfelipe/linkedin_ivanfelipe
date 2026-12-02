@@ -68,7 +68,7 @@ cv:
           - Implantação de CRM e automação de marketing para nutrição de leads e previsibilidade de pipeline.
           - Account-Based Marketing (ABM) com prospecção ativa e mensagem personalizada por segmento.
           - SEO técnico e marketing de conteúdo para geração de demanda recorrente.
-          - Gestão do time de marketing, alinhamento direto com Vendas e relacionamento com C-level.
+          - Gestão do time de marketing, relacionamento com C-level e alinhamento direto com Vendas.
 
       - company: V4 Company – Ferraz Piai & Co.
         position: Coordenador de Planejamento, Estratégia e Gestão (PE&G)
@@ -149,9 +149,10 @@ design:
     space_above: 0.55cm
     space_below: 0.25cm
   sections:
-    space_between_regular_entries: 1em
+    space_between_regular_entries: 0.8em
     show_time_spans_in: []
   entries:
+    allow_page_break: true
     highlights:
       space_between_items: 0.12em
   templates:
