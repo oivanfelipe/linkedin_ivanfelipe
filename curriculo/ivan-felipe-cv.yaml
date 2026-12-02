@@ -11,18 +11,34 @@ cv:
     - network: LinkedIn
       username: oivanfelipe
   sections:
-    resumo:
+    Resumo:
       - >-
         Transformo operação de marketing em crescimento previsível. Como Head de Marketing &
         Growth em um SaaS B2B, reduzi o **CPL em 50%** e aumentei em **140% as agendas mensais
-        em 45 dias**. Hoje coordeno squads multifuncionais na V4 Company, com foco em processo,
-        time e números que todo mundo entende.
-      - >-
-        Trajetória que começou na execução técnica de SEO, passou pela gestão de contas e pela
-        liderança de squads, e hoje integra Marketing, Comercial e Produto. Forte orientação a
-        métricas (CAC, LTV, ROI, ROAS) e previsibilidade de pipeline.
+        em 45 dias**. Hoje coordeno squads multifuncionais na V4 Company, integrando Marketing,
+        Comercial e Produto com foco em processo, time e números que todo mundo entende.
 
-    experiência:
+    Pontos fortes:
+      - bullet: "**Liderança que aproxima o time dos números:** metas e KPIs traduzidos em rotina clara para o squad."
+      - bullet: "**Estratégia que vira operação:** processos, playbooks e rotinas que tornam o crescimento previsível."
+      - bullet: "**Decisão rápida com base técnica:** leitura de dados (CAC, LTV, ROAS) para priorizar o que move o resultado."
+      - bullet: "**Base técnica + visão de negócio:** da execução de SEO e mídia paga ao planejamento de growth e pipeline B2B."
+
+    Principais skills:
+      - label: Growth e performance
+        details: Growth marketing, tráfego pago (Google Ads e Meta Ads), funis B2B, ABM, CRO, geração e nutrição de leads
+      - label: SEO e GEO
+        details: SEO técnico, on-page e off-page, link building, GEO (Generative Engine Optimization)
+      - label: Dados e CRM
+        details: CAC, LTV, ROI, ROAS, GA4, Search Console, SEMrush, automação de marketing, gestão de pipeline
+      - label: Gestão e liderança
+        details: Squads multifuncionais, planejamento estratégico, OKRs, Scrum, coaching de time, P&L de marketing
+      - label: Conteúdo e copy
+        details: Copywriting estratégico, storytelling, gatilhos mentais, estratégia de conteúdo B2B e B2C
+      - label: Ferramentas
+        details: WordPress, Rank Math, Tag Manager, Meta Business Suite, Notion, Google Workspace
+
+    Experiência:
       - company: V4 Company – Carvalho & Co.
         position: Coordenador de Planejamento, Estratégia e Gestão (PE&G)
         start_date: 2026-01
@@ -54,57 +70,43 @@ cv:
           - Redesenho da rotina de alinhamentos do time, priorizando clareza de escopo, expectativa e prioridade.
           - Gestão de KPIs (ROAS, CAC, LTV), processos internos e auditoria de qualidade das entregas.
 
-      - company: V4 Company – Ferraz Piai & Co.
-        position: Cap de Squad, Account Manager e Analista de SEO
-        start_date: 2024-01
+    Experiências anteriores:
+      - name: "**Cap de Squad**, V4 Company – Ferraz Piai & Co."
+        start_date: 2024-07
         end_date: 2025-01
-        highlights:
-          - "Cap de Squad (jul/2024 – jan/2025): coordenação de squads de performance com foco em tráfego pago e SEO."
-          - "Account Manager (mai/2024 – jul/2024): relacionamento com clientes, retenção de carteira e upsell."
-          - "Analista de SEO (jan/2024 – mai/2024): SEO on-page e off-page, palavras-chave e auditoria técnica."
-
-      - company: Agência Labpix
-        position: Analista de SEO
+      - name: "**Account Manager**, V4 Company – Ferraz Piai & Co."
+        start_date: 2024-05
+        end_date: 2024-07
+      - name: "**Analista de SEO**, V4 Company – Ferraz Piai & Co."
+        start_date: 2024-01
+        end_date: 2024-05
+      - name: "**Analista de SEO**, Agência Labpix"
         start_date: 2022-03
         end_date: 2024-01
-        highlights:
-          - Planejamento e execução de SEO para clientes de diferentes segmentos.
-          - Otimização técnica de sites, link building, monitoramento de rankings e relatórios mensais de desempenho.
-
-      - company: Fundação do ABC
-        position: Assistente Administrativo de Contratos
+      - name: "**Assistente Administrativo de Contratos**, Fundação do ABC"
         start_date: 2017-03
         end_date: 2023-05
-        highlights:
-          - Gestão e controle de contratos administrativos e interface com fornecedores.
 
-    formação:
+    Certificações Google:
+      - bullet: Google Analytics
+      - bullet: Google Ads – Pesquisa
+      - bullet: Google Ads – Display
+      - bullet: Google Ads – Criativos
+      - bullet: Google Ads – Métricas e mensuração
+      - bullet: Google Ads – IA
+
+    Outras certificações e cursos:
+      - bullet: Lean Six Sigma Yellow Belt
+      - bullet: "Cientista do Marketing – V4 Company Academy"
+      - bullet: "Gestão de Projetos – V4 Company Academy"
+      - bullet: "Fundamentos de Liderança – G4 Skills"
+      - bullet: "Copywriting e Gatilhos Mentais – Staage"
+
+    Formação:
       - institution: UNIP – Universidade Paulista
         area: Bacharelado em Comunicação Social – Publicidade e Propaganda
         start_date: 2014
         end_date: 2017
-
-    competências:
-      - label: Growth e performance
-        details: Tráfego pago, inbound, ABM, CRO, funis de vendas, geração e nutrição de leads
-      - label: SEO e GEO
-        details: SEO técnico, on-page e off-page, link building, GEO (Generative Engine Optimization)
-      - label: Mídia paga
-        details: Google Ads (Search, Display, YouTube), Meta Ads, gestão de budget e otimização de ROAS
-      - label: Dados e CRM
-        details: CAC, LTV, ROI, ROAS, GA4, Search Console, SEMrush, automação de marketing, gestão de pipeline
-      - label: Gestão e liderança
-        details: Squads multifuncionais, planejamento estratégico, OKRs, Scrum, coaching de time, P&L de marketing
-      - label: Conteúdo e copy
-        details: Copywriting estratégico, storytelling, gatilhos mentais, estratégia de conteúdo B2B e B2C
-      - label: Ferramentas
-        details: WordPress, Rank Math, Tag Manager, Meta Business Suite, Notion, Google Workspace
-
-    Certificações e cursos:
-      - bullet: "Google: Analytics, Pesquisa, Display, Criativos, métricas do Google Ads e IA"
-      - bullet: "Lean Six Sigma Yellow Belt"
-      - bullet: "V4 Company Academy: Cientista do Marketing; Gestão de Projetos"
-      - bullet: "G4 Skills: Fundamentos de Liderança · Staage: Copywriting e Gatilhos Mentais"
 
 design:
   theme: classic
