@@ -8,7 +8,7 @@ Para remover uma palavra: apague no `curriculo/ivan-felipe-cv.yaml` em todos os 
 
 | Termo | Onde aparece |
 |---|---|
-| Head de Marketing & Growth | Título, resumo, cargo na ALFA ERP |
+| Head de Marketing & Growth | Título, cargo na ALFA ERP |
 | Coordenador (de Marketing / Planejamento) | Cargos na V4 Company |
 | Growth Marketing | Resumo, competências, ALFA ERP |
 | Performance Marketing | Título, resumo, competências |
@@ -18,13 +18,13 @@ Para remover uma palavra: apague no `curriculo/ivan-felipe-cv.yaml` em todos os 
 | Tema | Termos | Onde aparece |
 |---|---|---|
 | Growth | growth marketing, geração de demanda (demand generation), lead generation, funil de vendas, CRO | Resumo, competências, experiência |
-| Aquisição | inbound marketing, outbound, ABM (Account-Based Marketing), parcerias | Competências, ALFA ERP |
+| Aquisição | inbound marketing, outbound, ABM (Account-Based Marketing), parcerias | Competências (sem ABM), ALFA ERP |
 | Mídia paga | mídia paga, tráfego pago, Google Ads, Meta Ads, gestão de budget, ROAS, CPL | Resumo, competências, experiência |
 | SEO e GEO | SEO técnico, SEO on-page e off-page, link building, marketing de conteúdo, GEO (Generative Engine Optimization) | Título, resumo, competências, experiência |
 | CRM e dados | CRM, automação de marketing, nutrição de leads, pipeline, Google Analytics 4, Search Console, SEMrush, Tag Manager | Resumo, competências, ALFA ERP |
-| Métricas | KPIs, CAC, LTV, ROAS, CPL, OKRs | Resumo, pontos fortes, competências, experiência |
-| Liderança | gestão de equipes, squads multifuncionais, planejamento estratégico, operações de marketing, coaching, P&L de marketing, Scrum | Competências, experiência |
-| Mercado | marketing B2B, SaaS, agência de performance | Título, resumo, ALFA ERP |
+| Métricas | KPIs, CAC, LTV, ROAS, CPL, OKRs | Resumo, competências, experiência (CPL só em competências e ALFA ERP) |
+| Liderança | gestão de equipes multifuncionais, squads, planejamento estratégico, operações de marketing, coaching, Scrum | Competências, experiência |
+| Mercado | marketing B2B, SaaS, agência de performance | Título (B2B), resumo, ALFA ERP |
 | Conteúdo | copywriting, storytelling, gatilhos mentais, estratégia de conteúdo | Competências |
 
 ## Estrutura (por que está assim)
@@ -33,7 +33,7 @@ Para remover uma palavra: apague no `curriculo/ivan-felipe-cv.yaml` em todos os 
 - **Cargo em negrito antes da empresa**: o cargo é o primeiro filtro de busca do recrutador.
 - **Cabeçalho sem ícones**: contato em texto puro, que todo ATS consegue ler.
 - **Uma coluna, texto alinhado à esquerda, sem hifenização**: evita palavras cortadas ("Marke-ting"), que o ATS não reconhece.
-- **Resultado com número no topo** (CPL -50%, agendas +140%): o recrutador lê o resumo primeiro.
+- **Resultado com número no primeiro item da ALFA ERP** (CPL -50%, agendas +140%), em negrito para chamar a atenção.
 - **3 últimos cargos detalhados e os anteriores em uma linha**: foco no que é relevante para a vaga, sem perder o histórico.
 
 ## Para levar ao LinkedIn

@@ -4,7 +4,7 @@
 # Para gerar: rendercv render curriculo/ivan-felipe-cv.yaml
 cv:
   name: Ivan Felipe
-  headline: Head de Marketing & Growth | Performance Marketing | SEO e GEO | Marketing B2B e SaaS
+  headline: Head de Marketing & Growth | Performance Marketing | SEO e GEO | Marketing B2B
   location: Santo André, SP
   email: ivanlippe@gmail.com
   phone: "+55 11 97622-2569"
@@ -15,24 +15,17 @@ cv:
     Resumo profissional:
       - >-
         Profissional de Marketing & Growth com experiência em marketing B2B, SaaS e agência de
-        performance. Transformo operação de marketing em crescimento previsível: como Head de
-        Marketing & Growth em um SaaS B2B, reduzi o **CPL em 50%** e aumentei em **140% as
-        agendas mensais em 45 dias**. Hoje coordeno squads multifuncionais na V4 Company,
-        integrando Marketing, Vendas e Produto com foco em processo, time e dados.
+        performance. Transformo operação de marketing em crescimento previsível. Hoje coordeno
+        um time multifuncional na V4 Company, integrando Marketing e Vendas com foco em
+        processo, gestão e dados.
       - >-
         Atuação em growth marketing, performance marketing, geração de demanda, mídia paga
         (Google Ads e Meta Ads), SEO, GEO, CRM e automação de marketing, com gestão orientada
-        a KPIs (CAC, LTV, ROAS, CPL).
-
-    Pontos fortes:
-      - bullet: "**Liderança orientada a dados:** metas, KPIs e OKRs traduzidos em rotina clara para o squad."
-      - bullet: "**Estratégia que vira operação:** processos, playbooks e rotinas que tornam o crescimento previsível."
-      - bullet: "**Decisão rápida com base técnica:** leitura de CAC, LTV e ROAS para priorizar o que move o resultado."
-      - bullet: "**Visão de funil completo:** da execução de SEO e mídia paga ao planejamento de growth e pipeline B2B."
+        a KPIs (CAC, LTV, ROAS).
 
     Competências-chave:
       - label: Growth e Performance Marketing
-        details: Growth marketing, performance marketing, geração de demanda (demand generation), lead generation, funil de vendas, CRO, inbound, outbound, ABM
+        details: Growth marketing, performance marketing, geração de demanda (demand generation), lead generation, funil de vendas, CRO, inbound, outbound
       - label: Mídia paga
         details: Google Ads (Search, Display, YouTube), Meta Ads (Facebook e Instagram), gestão de budget, otimização de ROAS e CPL
       - label: SEO e GEO
@@ -40,11 +33,9 @@ cv:
       - label: CRM, automação e dados
         details: CRM, automação de marketing, nutrição de leads, gestão de pipeline, Google Analytics 4, Google Search Console, SEMrush, Google Tag Manager
       - label: Liderança e gestão
-        details: Gestão de equipes, squads multifuncionais, planejamento estratégico, operações de marketing, OKRs, Scrum, coaching, P&L de marketing
+        details: Gestão de equipes multifuncionais, planejamento estratégico, operações de marketing, OKRs, Scrum, coaching
       - label: Conteúdo e copy
         details: Copywriting, storytelling, gatilhos mentais, estratégia de conteúdo B2B e B2C
-      - label: Ferramentas
-        details: WordPress, Rank Math, Meta Business Suite, Notion, Google Workspace
 
     Experiência profissional:
       - company: V4 Company – Carvalho & Co.
