@@ -1,0 +1,102 @@
+# Currículo gerado a partir dos dados do LinkedIn coletados neste repositório
+# (07, 08 e 09-*.md). Itens entre colchetes [ ] ainda não estão nos dados:
+# preencha e rode `rendercv render curriculo/ivan-felipe-cv.yaml`.
+cv:
+  name: Ivan Felipe
+  headline: Líder de Growth & Performance | SEO + GEO | Operação de marketing com crescimento previsível
+  location: "[Cidade, UF]"
+  social_networks:
+    - network: LinkedIn
+      username: oivanfelipe
+  sections:
+    resumo:
+      - >-
+        Transformo operação de marketing em crescimento previsível. Em uma operação B2B de
+        serviços, reduzi o **CPL em 50%** e aumentei em **140% as agendas mensais em 45 dias**.
+        Hoje coordeno squads na V4 Company (unidade Carvalho & Co.), com foco em processo,
+        time e números que todo mundo entende.
+      - >-
+        Trajetória que começou na execução técnica de SEO, passou pela gestão de contas e pela
+        liderança de squads com metas e KPIs, e hoje conecta Marketing, Comercial e Produto
+        para dar previsibilidade ao pipeline.
+
+    experiência:
+      - company: V4 Company (unidade Carvalho & Co.)
+        position: Coordenador de PE&G (Planejamento, Estratégia e Gestão)
+        start_date: 2026-01
+        end_date: present
+        location: "[Cidade, UF]"
+        highlights:
+          - Coordenação de squads de growth e performance com rotinas, metas e KPIs claros para o time.
+          - Integração entre Marketing, Comercial e Produto para dar previsibilidade ao pipeline dos clientes.
+          - Condução do diagnóstico e do planejamento de novos clientes (mercado, ICP, funil de marketing e vendas, projeção de mídia).
+          - Estruturação de processos comerciais na fase inicial dos projetos, organizando a base de vendas antes da implantação de CRM.
+
+      - company: Empresa B2B de serviços de TI (confidencial)
+        position: "[Cargo]"
+        date: "[mês] 2025 – jan. 2026"
+        location: "[Cidade, UF]"
+        highlights:
+          - "Redução de **50% no CPL** e aumento de **140% nas agendas mensais** em 45 dias (base de comparação: julho de 2025)."
+          - Estruturação da operação de marketing B2B e otimização do funil de geração de demanda.
+
+      - company: V4 Company
+        position: "[Cargo]"
+        date: "[início] – [fim]"
+        location: "[Cidade, UF]"
+        highlights:
+          - Coordenação de **30 contas simultâneas**, com gestão de clientes, time e alinhamento com o comercial.
+          - Liderança de squads com metas e KPIs; redesenho da rotina de alinhamentos para priorizar clareza de escopo, expectativa e prioridade.
+
+      - company: Labpix
+        position: "[Cargo]"
+        date: "[início] – [fim]"
+        location: "[Cidade, UF]"
+        highlights:
+          - Execução técnica de SEO, auditorias técnicas, on-page, off-page e link building.
+          - Monitoramento e análise com Google Search Console e SEMrush.
+
+    formação:
+      - institution: "[Instituição]"
+        area: "[Curso]"
+        degree: "[Grau]"
+        date: "[ano de conclusão]"
+
+    competências:
+      - label: Growth e performance
+        details: Growth marketing, mídia paga, geração de demanda, otimização de funil B2B
+      - label: SEO e GEO
+        details: SEO técnico, on-page e off-page, link building, GEO (Generative Engine Optimization)
+      - label: Operação de marketing
+        details: Processos, playbooks, rotinas, KPIs, integração Marketing, Comercial e Produto
+      - label: Liderança
+        details: Gestão de squads, desenvolvimento de time, gestão de contas
+      - label: Ferramentas
+        details: Google Analytics, Google Ads, Google Search Console, SEMrush
+      - label: Certificações
+        details: "Google (Analytics, Pesquisa, Display, Criativos, métricas do Google Ads e IA); Lean Six Sigma Yellow Belt"
+
+design:
+  theme: classic
+  page:
+    size: a4
+    top_margin: 0.5in
+    bottom_margin: 0.5in
+    show_footer: false
+    show_top_note: false
+  colors:
+    name: rgb(20, 45, 80)
+    headline: rgb(20, 45, 80)
+    connections: rgb(20, 45, 80)
+    section_titles: rgb(20, 45, 80)
+    links: rgb(20, 45, 80)
+
+locale:
+  language: portuguese
+
+settings:
+  render_command:
+    output_folder: output
+    dont_generate_html: true
+    dont_generate_markdown: true
+  pdf_title: Ivan Felipe - Currículo
