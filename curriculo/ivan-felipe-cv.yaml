@@ -143,7 +143,7 @@ design:
     space_between_regular_entries: 0.8em
     show_time_spans_in: []
   entries:
-    allow_page_break: true
+    allow_page_break: false
     highlights:
       space_between_items: 0.12em
   templates:
