@@ -36,3 +36,4 @@ Gatilho: Ivan cola um e-mail de vaga (ou diz "a vaga da empresa X que chegou no 
 | Data | Empresa | Cargo | Recrutador | CV adaptado? | Status |
 |---|---|---|---|---|---|
 | 2026-12-03 | Uaipe | CMO B2B (100% remoto) | contato@uaipe.com.br | Sim (`curriculo/vagas/uaipe-cmo.yaml`) | Enviado |
+| 2026-12-03 | Talent Group (cliente: rastreamento veicular) | Gerente de Marketing – vaga 11310 (híbrido, Zona Sul SP) | grazielle.prianti@talentgroup.com.br | Sim (`curriculo/vagas/talentgroup-11310-gerente-marketing.yaml`) | Enviado |
