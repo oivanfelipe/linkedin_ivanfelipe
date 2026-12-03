@@ -16,12 +16,13 @@ Gatilho: Ivan cola um e-mail de vaga (ou diz "a vaga da empresa X que chegou no 
 
 ## 3. Escrever o e-mail
 - Assunto: o que a vaga pedir; senão `Candidatura – <Cargo> | Ivan Felipe`.
-- Corpo (curto, 120–180 palavras, texto puro):
-  1. Abertura direta: vaga + por que essa empresa.
-  2. 2–3 provas conectadas aos requisitos (ex.: CPL -50% e agendas +140% em 45 dias na ALFA ERP; carteira de 30 contas na V4; liderança de squad multifuncional).
-  3. CTA: disponibilidade para conversa.
+- Corpo: apresentação rápida e construtiva (60–100 palavras, texto puro). Nada detalhado, sem números/resultados.
+  1. Cumprimento + interesse na vaga.
+  2. Quem é o Ivan em 1–2 frases (área de atuação e momento atual), conectado ao que a vaga busca.
+  3. Currículo em anexo + disponibilidade para conversar.
   4. Assinatura: Ivan Felipe | +55 11 97622-2569 | linkedin.com/in/oivanfelipe
-- Tom: profissional, confiante, sem clichês e sem bajulação.
+- Tom: cordial, direto, confiante, sem clichês e sem bajulação.
+- Conta de envio: sempre o Gmail pessoal ivanlippe@gmail.com.
 
 ## 4. Enviar
 - Mostrar ao Ivan: destinatário, assunto, corpo e se o CV foi adaptado (o que mudou).
