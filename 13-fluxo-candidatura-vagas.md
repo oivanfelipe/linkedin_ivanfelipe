@@ -20,7 +20,7 @@ Gatilho: Ivan cola um e-mail de vaga (ou diz "a vaga da empresa X que chegou no 
   1. Cumprimento + interesse na vaga.
   2. Quem é o Ivan em 1–2 frases (área de atuação e momento atual), conectado ao que a vaga busca.
   3. Currículo em anexo + disponibilidade para conversar.
-  4. Assinatura: Ivan Felipe | +55 11 97622-2569 | linkedin.com/in/oivanfelipe
+  4. Assinatura: Ivan Felipe | +55 11 97622-2569 | https://br.linkedin.com/in/oivanfelipe
 - Tom: cordial, direto, confiante, sem clichês e sem bajulação.
 - Conta de envio: sempre o Gmail pessoal ivanlippe@gmail.com.
 
