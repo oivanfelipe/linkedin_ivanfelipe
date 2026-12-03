@@ -32,3 +32,4 @@ Gatilho: Ivan cola um e-mail de vaga (ou diz "a vaga da empresa X que chegou no 
 ## Registro de candidaturas
 | Data | Empresa | Cargo | Recrutador | CV adaptado? | Status |
 |---|---|---|---|---|---|
+| 2026-12-03 | Uaipe | CMO B2B (100% remoto) | contato@uaipe.com.br | Sim (`curriculo/vagas/uaipe-cmo.yaml`) | Enviado |
