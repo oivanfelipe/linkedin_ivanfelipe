@@ -26,6 +26,8 @@ Gatilho: Ivan cola um e-mail de vaga (ou diz "a vaga da empresa X que chegou no 
 
 ## 4. Enviar
 - Mostrar ao Ivan: destinatário, assunto, corpo e se o CV foi adaptado (o que mudou).
+- **Só enviar com autorização clara e explícita do Ivan** (ex.: "pode enviar", "envia"). Pedido de ajuste no texto NÃO é autorização: ajustar, mostrar a versão final e perguntar de novo.
+- Exceção ao "sem resultado": se a vaga pedir explicitamente um exemplo de resultado, incluir uma frase curta com ele.
 - Enviar via Gmail (`send_message`, com o PDF anexado). Se a vaga veio por e-mail, responder na própria thread (`replyThreadId`).
 - Registrar abaixo.
 
