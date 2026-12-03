@@ -20,12 +20,13 @@ Gatilho: Ivan cola um e-mail de vaga (ou diz "a vaga da empresa X que chegou no 
   1. Cumprimento + interesse na vaga.
   2. Quem é o Ivan em 1–2 frases (área de atuação e momento atual), conectado ao que a vaga busca.
   3. Currículo em anexo + disponibilidade para conversar.
-  4. Assinatura: Ivan Felipe | +55 11 97622-2569 | https://br.linkedin.com/in/oivanfelipe
+  4. Fechar com "Abraço," — sem assinatura no corpo: enviar com a assinatura do Gmail (`includeSignature: true`).
 - Tom: cordial, direto, confiante, sem clichês e sem bajulação.
 - Conta de envio: sempre o Gmail pessoal ivanlippe@gmail.com.
 
 ## 4. Enviar
 - Mostrar ao Ivan: destinatário, assunto, corpo e se o CV foi adaptado (o que mudou).
+- Se o Ivan pedir, mandar antes um teste idêntico para ivanlippe@gmail.com.
 - **Só enviar com autorização clara e explícita do Ivan** (ex.: "pode enviar", "envia"). Pedido de ajuste no texto NÃO é autorização: ajustar, mostrar a versão final e perguntar de novo.
 - Exceção ao "sem resultado": se a vaga pedir explicitamente um exemplo de resultado, incluir uma frase curta com ele.
 - Enviar via Gmail (`send_message`, com o PDF anexado). Se a vaga veio por e-mail, responder na própria thread (`replyThreadId`).
